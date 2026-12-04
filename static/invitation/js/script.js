@@ -1042,7 +1042,7 @@ if ('IntersectionObserver' in window) {
 const ROYAL_TRANSLATIONS = {
   "en": {
     "peeking_invocation": "|| SHREE GANESHAYA NAMAH ||",
-    "peeking_couple": "VIPUL & TOSHI",
+    "peeking_couple": "TOSHI & VIPUL",
     "peeking_tag": "The Royal Wedding Invitation",
     "flap_calligraphy": "You are invited!",
     "seal_tap_badge": "TAP TO OPEN",
@@ -1151,7 +1151,7 @@ const ROYAL_TRANSLATIONS = {
   },
   "hi": {
     "peeking_invocation": "|| श्री गणेशाय नमः ||",
-    "peeking_couple": "विपुल एवं तोषी",
+    "peeking_couple": "तोषी एवं विपुल",
     "peeking_tag": "शाही विवाह निमंत्रण",
     "flap_calligraphy": "सादर आमंत्रण",
     "seal_tap_badge": "खोलने के लिए स्पर्श करें",
